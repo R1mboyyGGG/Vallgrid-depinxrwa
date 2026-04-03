@@ -86,7 +86,7 @@ export default function NodePage() {
             <div className="text-6xl">🛰️</div>
             <h2 className="text-3xl font-bold">Sambungkan dompet Base kamu</h2>
             <p className="text-slate-400 max-w-2xl mx-auto">
-              Node warga butuh identitas on-chain untuk mencatat attestation. Setiap bukti sah menghasilkan CIV credits
+              Node warga butuh identitas on-chain untuk mencatat attestation. Setiap bukti sah menghasilkan $VALL credits
               dan bantu lindungi aset publik Indonesia.
             </p>
             <div className="flex justify-center">
@@ -124,7 +124,7 @@ export default function NodePage() {
 
               <div className="grid grid-cols-2 md:grid-cols-6 gap-4">
                 <StatCard
-                  label="CIV Credits (lifetime)"
+                  label="$VALL Credits (lifetime)"
                   value={nodeState.totalEarnings.toFixed(4)}
                   icon={<FaCoins className="text-emerald-300" />}
                   sub="Proof-of-field"
@@ -200,7 +200,7 @@ export default function NodePage() {
                           : 'bg-slate-800 text-slate-500 cursor-not-allowed border border-slate-700'
                       }`}
                     >
-                      <FaCoins /> Klaim CIV
+                      <FaCoins /> Klaim $VALL
                     </button>
                   </div>
 
@@ -310,11 +310,11 @@ export default function NodePage() {
                 <div className="rounded-3xl border border-amber-500/40 bg-gradient-to-r from-amber-900/30 to-orange-900/30 p-6 space-y-3">
                   <h3 className="text-lg font-semibold text-amber-200">Skema Reward</h3>
                   <p className="text-sm text-amber-100">
-                    CIV credits dihitung dari kombinasi reputasi, uptime, dan jumlah attestation yang valid.
+                    $VALL credits dihitung dari kombinasi reputasi, uptime, dan jumlah attestation yang valid.
                   </p>
                   <div className="rounded-2xl bg-black/40 p-4 text-center">
                     <p className="text-xs text-slate-400 mb-1">Tarif saat ini</p>
-                    <p className="text-3xl font-bold text-amber-300">0.045 CIV</p>
+                    <p className="text-3xl font-bold text-amber-300">0.045 $VALL</p>
                     <p className="text-xs text-slate-500">per attestation final</p>
                   </div>
                 </div>
