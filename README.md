@@ -22,7 +22,7 @@ VALHALLA GRID is a proof-of-concept Web3 platform that explores how decentralize
 
 The platform enables decentralized verification of public assets, including land, infrastructure, government facilities, and treasury allocations. Instead of relying on a single authority, multiple validator nodes verify submitted information before immutable records are stored on-chain.
 
-The project demonstrates how blockchain can be applied beyond digital finance by bringing transparency and auditability into real-world governance. :contentReference[oaicite:0]{index=0}
+The project demonstrates how blockchain can be applied beyond digital finance by bringing transparency and auditability into real-world governance. 
 
 ---
 
@@ -44,7 +44,7 @@ VALHALLA GRID addresses these issues by introducing decentralized validation and
 
 The platform combines DePIN infrastructure, smart contracts, and Real World Asset (RWA) tokenization into a single verification workflow.
 Every submitted asset must pass cross-validation by multiple decentralized validator nodes before its metadata is permanently recorded on blockchain.
-This approach increases transparency while significantly reducing opportunities for data manipulation. :contentReference[oaicite:2]{index=2}
+This approach increases transparency while significantly reducing opportunities for data manipulation. 
 
 ---
 
@@ -98,8 +98,6 @@ This approach increases transparency while significantly reducing opportunities 
 | Web3 Libraries | Wagmi, RainbowKit |
 | RPC Provider | Alchemy, Infura |
 
-:contentReference[oaicite:3]{index=3}
-
 ---
 
 # 🔄 Verification Workflow
@@ -121,8 +119,6 @@ This approach increases transparency while significantly reducing opportunities 
 - Cross-node verification
 - Audit-ready smart contract architecture
 
-:contentReference[oaicite:4]{index=4}
-
 ---
 
 # 🚀 Future Improvements
@@ -133,8 +129,6 @@ This approach increases transparency while significantly reducing opportunities 
 - DAO governance
 - Government open-data integration
 - Real-time infrastructure monitoring
-
-:contentReference[oaicite:5]{index=5}
 
 ---
 
